@@ -1,0 +1,27 @@
+# requirements_phase3.txt
+# Phase 3 — Fraud Detection dependencies
+#
+# INSTALL ORDER MATTERS — do not reorder:
+#   pip install -r requirements_phase3.txt
+#
+# C2 / C3 fix: mediapipe must stay at 0.10.9
+#   mp.solutions (used by Phase 2 AND Phase 3) is removed in 0.10.10+
+#   Upgrading mediapipe will silently break Phase 2 concentration analysis.
+#
+# C3 fix: tensorflow must stay at 2.13.x
+#   TF >= 2.14 introduces Keras 3 and a protobuf version conflict with
+#   mediapipe 0.10.9. The saved lstm_fraud_model.h5 requires TF 2.13 Keras.
+
+# Step 1 — lock mediapipe first (all others must respect its protobuf pin)
+mediapipe==0.10.9
+
+# Step 2 — TF after mediapipe so protobuf is already resolved
+tensorflow==2.13.0
+
+# Step 3 — ultralytics is flexible, installs cleanly after the above
+ultralytics>=8.0.0
+
+# Step 4 — already installed by SISA base environment, listed for completeness
+# scikit-learn>=1.0.0   # already present
+# joblib>=1.0.0         # already present
+# opencv-contrib-python # already present via mediapipe dependency

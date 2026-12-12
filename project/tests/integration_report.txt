@@ -1,0 +1,25 @@
+Integration Test Report — 2026-05-01 02:36:12.537006
+==================================================
+Results: 73/73 passed, 0 failed
+
+Performance:
+  simulation_600_updates            118.4ms
+  config_import                      20.6ms
+  db_init                            15.0ms
+  flush_snapshots                    13.7ms
+  models_p2                           6.7ms
+  render_frame                        4.9ms
+  flush_events                        3.8ms
+  attendance_override                 3.7ms
+  save_summaries                      3.7ms
+  gen_summaries                       3.0ms
+  migration                           3.0ms
+  config_p2                           0.9ms
+  head_pose_init                      0.8ms
+  eye_det_init                        0.7ms
+  analyzer_init                       0.7ms
+  read_metrics                        0.5ms
+  detect_anomalies                    0.3ms
+  session_stats                       0.2ms
+  read_latest                         0.2ms
+  read_summaries                      0.1ms
