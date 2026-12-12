@@ -1,0 +1,202 @@
+2026-01-29 01:21:48 - attendance_app - INFO - Session started: Session_20260129_0121 (Type: Cours)
+2026-01-29 01:21:48 - attendance_app - INFO - Session ended: Session_20260129_0121 | Total: 1 | Present: 0
+2026-01-29 01:25:02 - attendance_app - INFO - Session started: Session_20260129_0125 (Type: Cours)
+2026-01-29 01:25:02 - attendance_app - INFO - Session ended: Session_20260129_0125 | Total: 1 | Present: 0
+2026-01-29 01:25:33 - attendance_app - INFO - Session started: Session_20260129_0125 (Type: Cours)
+2026-01-29 01:26:53 - attendance_app - INFO - Session ended: Session_20260129_0125 | Total: 1 | Present: 0
+2026-01-29 01:27:50 - attendance_app - INFO - Session started: Session_20260129_0127 (Type: Cours)
+2026-01-29 01:28:06 - attendance_app - INFO - Session ended: Session_20260129_0127 | Total: 1 | Present: 0
+2026-01-29 01:28:28 - attendance_app - INFO - Session started: Session_20260129_0128 (Type: Cours)
+2026-01-29 01:28:39 - attendance_app - INFO - Session ended: Session_20260129_0128 | Total: 1 | Present: 0
+2026-01-29 01:29:52 - attendance_app - INFO - Session started: Session_20260129_0129 (Type: Cours)
+2026-01-29 01:29:54 - attendance_app - INFO - Session ended: Session_20260129_0129 | Total: 1 | Present: 0
+2026-01-29 01:33:07 - attendance_app - INFO - Session started: Session_20260129_0133 (Type: Cours)
+2026-01-29 01:33:11 - attendance_app - INFO - Session ended: Session_20260129_0133 | Total: 1 | Present: 0
+2026-01-29 01:40:31 - attendance_app - INFO - Session started: Session_20260129_0140 (Type: Cours)
+2026-01-29 01:40:31 - attendance_app - INFO - Session ended: Session_20260129_0140 | Total: 1 | Present: 0
+2026-01-29 01:43:29 - attendance_app - INFO - Session started: Session_20260129_0143 (Type: Cours)
+2026-01-29 01:43:35 - attendance_app - INFO - Session ended: Session_20260129_0143 | Total: 1 | Present: 0
+2026-01-29 01:49:13 - attendance_app - INFO - [SYSTEM_EXIT] User exited at session selection
+2026-01-29 02:50:39 - attendance_app - INFO - [SYSTEM_EXIT] User exited at session selection
+2026-01-29 16:09:27 - attendance_app - INFO - [SYSTEM_EXIT] User exited at session selection
+2026-01-29 16:40:53 - attendance_app - INFO - [SYSTEM_EXIT] User exited at session selection
+2026-01-29 21:41:10 - attendance_app - INFO - [SYSTEM_EXIT] User exited at session selection
+2026-01-29 21:48:56 - attendance_app - INFO - Session started: Session_20260129_2148 (Type: Cours)
+2026-01-29 21:49:59 - attendance_app - INFO - Session ended: Session_20260129_2148 | Total: 1 | Present: 0
+2026-01-29 21:50:53 - attendance_app - INFO - Session started: Session_20260129_2150 (Type: Cours)
+2026-01-29 21:50:59 - attendance_app - INFO - Session ended: Session_20260129_2150 | Total: 1 | Present: 0
+2026-01-29 21:51:32 - attendance_app - INFO - Session started: Session_20260129_2151 (Type: Cours)
+2026-01-29 21:51:35 - attendance_app - INFO - Session ended: Session_20260129_2151 | Total: 1 | Present: 0
+2026-01-29 23:04:37 - attendance_app - INFO - Session started: Session_20260129_2304 (Type: Cours)
+2026-01-29 23:05:13 - attendance_app - INFO - Session ended: Session_20260129_2304 | Total: 1 | Present: 0
+2026-01-29 23:05:32 - attendance_app - INFO - Session started: Session_20260129_2305 (Type: Cours)
+2026-01-29 23:05:47 - attendance_app - INFO - Session ended: Session_20260129_2305 | Total: 1 | Present: 0
+2026-01-29 23:06:24 - attendance_app - INFO - Session started: Session_20260129_2306 (Type: Cours)
+2026-01-29 23:08:01 - attendance_app - INFO - Session ended: Session_20260129_2306 | Total: 1 | Present: 0
+2026-01-29 23:08:01 - attendance_app - INFO - Session ended: Session_20260129_2306 | Total: 1 | Present: 0
+2026-01-29 23:08:01 - attendance_app - INFO - Session ended: Session_20260129_2306 | Total: 1 | Present: 0
+2026-01-29 23:08:28 - attendance_app - INFO - Session started: Session_20260129_2308 (Type: Cours)
+2026-01-29 23:09:32 - attendance_app - INFO - Session ended: Session_20260129_2308 | Total: 1 | Present: 0
+2026-01-29 23:09:32 - attendance_app - INFO - Session ended: Session_20260129_2308 | Total: 1 | Present: 0
+2026-01-29 23:09:32 - attendance_app - INFO - Session ended: Session_20260129_2308 | Total: 1 | Present: 0
+2026-01-30 17:43:59 - attendance_app - INFO - Session started: Session_20260130_1743 (Type: Cours)
+2026-01-30 17:44:08 - attendance_app - INFO - Session ended: Session_20260130_1743 | Total: 1 | Present: 0
+2026-02-01 02:16:19 - attendance_app - INFO - [SYSTEM_EXIT] User exited at session selection
+2026-02-01 02:16:52 - attendance_app - INFO - Session started: Session_20260201_0216 (Type: Cours)
+2026-02-01 02:17:13 - attendance_app - INFO - Session ended: Session_20260201_0216 | Total: 1 | Present: 0
+2026-02-01 02:19:15 - attendance_app - INFO - Session started: Session_20260201_0219 (Type: Examen)
+2026-02-01 02:20:24 - attendance_app - INFO - Session ended: Session_20260201_0219 | Total: 1 | Present: 0
+2026-02-01 02:20:24 - attendance_app - INFO - Session ended: Session_20260201_0219 | Total: 1 | Present: 0
+2026-02-01 02:20:24 - attendance_app - INFO - Session ended: Session_20260201_0219 | Total: 1 | Present: 0
+2026-02-01 02:20:54 - attendance_app - INFO - Session started: Session_20260201_0220 (Type: Cours)
+2026-02-01 02:23:41 - attendance_app - INFO - Session ended: Session_20260201_0220 | Total: 1 | Present: 0
+2026-04-27 01:43:39 - attendance_app - INFO - [TEST] Integration test started
+2026-04-27 01:52:17 - attendance_app - INFO - [SYSTEM_EXIT] User exited at session selection
+2026-04-27 01:54:24 - attendance_app - INFO - [TEST] Integration test started
+2026-04-27 02:12:39 - attendance_app - INFO - Session started: 1 (Type: Concentration_v2)
+2026-04-27 02:15:10 - attendance_app - INFO - [ATTN_EVENT] SUSTAINED_FOCUS severity=LOW
+2026-04-27 02:39:39 - attendance_app - INFO - [TEST] Integration test started
+2026-04-27 02:39:53 - attendance_app - INFO - [TEST] Integration test started
+2026-04-27 02:40:06 - attendance_app - INFO - [TEST] Integration test started
+2026-04-27 02:42:08 - attendance_app - INFO - [TEST] Integration test started
+2026-04-27 12:34:15 - attendance_app - INFO - [TEST] Integration test started
+2026-04-27 12:36:12 - attendance_app - INFO - [TEST] Integration test started
+2026-04-29 13:14:36 - attendance_app - INFO - Session started: Session_20260429_1314 (Type: Cours)
+2026-04-29 13:14:37 - attendance_app - INFO - Session ended: Session_20260429_1314 | Total: 1 | Present: 0
+2026-04-30 15:08:39 - attendance_app - INFO - Session started: Session_20260430_1508 (Type: Cours)
+2026-04-30 15:08:40 - attendance_app - INFO - Session ended: Session_20260430_1508 | Total: 1 | Present: 0
+2026-04-30 20:26:32 - attendance_app - INFO - Session started: Session_20260430_2026 (Type: Cours)
+2026-04-30 20:26:34 - attendance_app - INFO - Session ended: Session_20260430_2026 | Total: 1 | Present: 0
+2026-04-30 20:26:58 - attendance_app - INFO - Session started: Session_20260430_2026 (Type: Cours)
+2026-04-30 20:26:58 - attendance_app - INFO - Session started: Session_20260430_2026 (Type: Cours)
+2026-04-30 20:26:58 - attendance_app - INFO - Session started: Session_20260430_2026 (Type: Cours)
+2026-04-30 20:26:59 - attendance_app - INFO - Session ended: Session_20260430_2026 | Total: 1 | Present: 0
+2026-04-30 20:26:59 - attendance_app - INFO - Session ended: Session_20260430_2026 | Total: 1 | Present: 0
+2026-04-30 20:26:59 - attendance_app - INFO - Session ended: Session_20260430_2026 | Total: 1 | Present: 0
+2026-05-01 01:10:28 - attendance_app - INFO - Session started: Session_20260501_0110 (Type: Cours)
+2026-05-01 01:10:29 - attendance_app - INFO - Session ended: Session_20260501_0110 | Total: 1 | Present: 0
+2026-05-01 01:10:55 - attendance_app - INFO - Session started: Session_20260501_0110 (Type: Cours)
+2026-05-01 01:10:55 - attendance_app - INFO - Session started: Session_20260501_0110 (Type: Cours)
+2026-05-01 01:10:55 - attendance_app - INFO - Session started: Session_20260501_0110 (Type: Cours)
+2026-05-01 01:10:56 - attendance_app - INFO - Session ended: Session_20260501_0110 | Total: 1 | Present: 0
+2026-05-01 01:10:56 - attendance_app - INFO - Session ended: Session_20260501_0110 | Total: 1 | Present: 0
+2026-05-01 01:10:56 - attendance_app - INFO - Session ended: Session_20260501_0110 | Total: 1 | Present: 0
+2026-05-01 01:33:07 - attendance_app - INFO - Session started: Session_20260501_0133 (Type: Cours)
+2026-05-01 01:33:08 - attendance_app - INFO - Session ended: Session_20260501_0133 | Total: 1 | Present: 0
+2026-05-01 01:33:34 - attendance_app - INFO - Session started: Session_20260501_0133 (Type: Cours)
+2026-05-01 01:33:34 - attendance_app - INFO - Session started: Session_20260501_0133 (Type: Cours)
+2026-05-01 01:33:34 - attendance_app - INFO - Session started: Session_20260501_0133 (Type: Cours)
+2026-05-01 01:33:35 - attendance_app - INFO - Session ended: Session_20260501_0133 | Total: 1 | Present: 0
+2026-05-01 01:33:35 - attendance_app - INFO - Session ended: Session_20260501_0133 | Total: 1 | Present: 0
+2026-05-01 01:33:35 - attendance_app - INFO - Session ended: Session_20260501_0133 | Total: 1 | Present: 0
+2026-05-01 01:40:01 - attendance_app - INFO - Session started: Session_20260501_0140 (Type: Cours)
+2026-05-01 01:40:02 - attendance_app - INFO - Session ended: Session_20260501_0140 | Total: 1 | Present: 0
+2026-05-01 01:40:28 - attendance_app - INFO - Session started: Session_20260501_0140 (Type: Cours)
+2026-05-01 01:40:28 - attendance_app - INFO - Session started: Session_20260501_0140 (Type: Cours)
+2026-05-01 01:40:28 - attendance_app - INFO - Session started: Session_20260501_0140 (Type: Cours)
+2026-05-01 01:40:29 - attendance_app - INFO - Session ended: Session_20260501_0140 | Total: 1 | Present: 0
+2026-05-01 01:40:29 - attendance_app - INFO - Session ended: Session_20260501_0140 | Total: 1 | Present: 0
+2026-05-01 01:40:29 - attendance_app - INFO - Session ended: Session_20260501_0140 | Total: 1 | Present: 0
+2026-05-01 02:36:08 - attendance_app - INFO - [TEST] Integration test started
+2026-05-01 02:46:10 - attendance_app - INFO - Session started: Session_20260501_0246 (Type: Cours)
+2026-05-01 02:47:14 - attendance_app - INFO - Session ended: Session_20260501_0246 | Total: 1 | Present: 0
+2026-05-01 02:47:41 - attendance_app - INFO - Session started: Session_20260501_0247 (Type: Cours)
+2026-05-01 02:47:41 - attendance_app - INFO - Session started: Session_20260501_0247 (Type: Cours)
+2026-05-01 02:48:01 - attendance_app - INFO - Session ended: Session_20260501_0247 | Total: 1 | Present: 0
+2026-05-01 02:48:01 - attendance_app - INFO - Session ended: Session_20260501_0247 | Total: 1 | Present: 0
+2026-05-01 18:35:07 - attendance_app - INFO - Session started: Session_20260501_1835 (Type: Cours)
+2026-05-01 18:35:07 - attendance_app - INFO - Session started: Session_20260501_1835 (Type: Cours)
+2026-05-01 18:35:07 - attendance_app - INFO - Session started: Session_20260501_1835 (Type: Cours)
+2026-05-01 18:35:07 - attendance_app - INFO - Session started: Session_20260501_1835 (Type: Cours)
+2026-05-01 18:35:07 - attendance_app - INFO - Session started: Session_20260501_1835 (Type: Cours)
+2026-05-01 18:35:07 - attendance_app - INFO - Session started: Session_20260501_1835 (Type: Cours)
+2026-05-01 18:48:04 - attendance_app - INFO - Session ended: Session_20260501_1835 | Total: 1 | Present: 0
+2026-05-01 18:48:04 - attendance_app - INFO - Session ended: Session_20260501_1835 | Total: 1 | Present: 0
+2026-05-01 18:48:04 - attendance_app - INFO - Session ended: Session_20260501_1835 | Total: 1 | Present: 0
+2026-05-01 18:48:04 - attendance_app - INFO - Session ended: Session_20260501_1835 | Total: 1 | Present: 0
+2026-05-01 18:48:04 - attendance_app - INFO - Session ended: Session_20260501_1835 | Total: 1 | Present: 0
+2026-05-01 18:48:04 - attendance_app - INFO - Session ended: Session_20260501_1835 | Total: 1 | Present: 0
+2026-05-01 18:48:50 - attendance_app - INFO - Session started: Session_20260501_1848 (Type: Cours)
+2026-05-01 18:50:28 - attendance_app - INFO - Session ended: Session_20260501_1848 | Total: 1 | Present: 0
+2026-05-01 18:50:55 - attendance_app - INFO - Session started: Session_20260501_1850 (Type: Cours)
+2026-05-01 18:50:55 - attendance_app - INFO - Session started: Session_20260501_1850 (Type: Cours)
+2026-05-01 18:53:19 - attendance_app - INFO - Session ended: Session_20260501_1850 | Total: 1 | Present: 0
+2026-05-01 18:53:19 - attendance_app - INFO - Session ended: Session_20260501_1850 | Total: 1 | Present: 0
+2026-05-01 18:53:52 - attendance_app - INFO - Session started: Session_20260501_1853 (Type: Cours)
+2026-05-01 18:53:52 - attendance_app - INFO - Session started: Session_20260501_1853 (Type: Cours)
+2026-05-01 18:53:52 - attendance_app - INFO - Session started: Session_20260501_1853 (Type: Cours)
+2026-05-01 18:53:52 - attendance_app - INFO - Session started: Session_20260501_1853 (Type: Cours)
+2026-05-01 18:53:52 - attendance_app - INFO - Session started: Session_20260501_1853 (Type: Cours)
+2026-05-01 18:59:53 - attendance_app - INFO - Session started: Session_20260501_1859 (Type: Examen)
+2026-05-01 19:00:54 - attendance_app - INFO - Session started: Session_20260501_1900 (Type: Examen)
+2026-05-01 19:08:52 - attendance_app - INFO - Session ended: Session_20260501_1900 | Total: 1 | Present: 0
+2026-05-01 19:17:36 - attendance_app - INFO - Session started: Session_20260501_1917 (Type: Cours)
+2026-05-01 19:17:36 - attendance_app - INFO - Session started: Session_20260501_1917 (Type: Cours)
+2026-05-01 19:17:43 - attendance_app - INFO - Session ended: Session_20260501_1917 | Total: 1 | Present: 0
+2026-05-01 19:17:43 - attendance_app - INFO - Session ended: Session_20260501_1917 | Total: 1 | Present: 0
+2026-05-02 17:07:10 - attendance_app - INFO - Session started: Cours_CG_2026_S1_20260502 (Type: Cours)
+2026-05-02 17:07:42 - attendance_app - INFO - Session ended: Cours_CG_2026_S1_20260502 | Total: 1 | Present: 0
+2026-05-02 17:08:55 - attendance_app - INFO - Session started: Exam_CG_2026_20260502_1708 (Type: Examen)
+2026-05-02 17:08:55 - attendance_app - INFO - Session started: Exam_CG_2026_20260502_1708 (Type: Examen)
+2026-05-02 17:08:55 - attendance_app - INFO - Session started: Exam_CG_2026_20260502_1708 (Type: Examen)
+2026-05-02 17:09:36 - attendance_app - INFO - Session ended: Exam_CG_2026_20260502_1708 | Total: 1 | Present: 0
+2026-05-02 17:09:36 - attendance_app - INFO - Session ended: Exam_CG_2026_20260502_1708 | Total: 1 | Present: 0
+2026-05-02 17:09:36 - attendance_app - INFO - Session ended: Exam_CG_2026_20260502_1708 | Total: 1 | Present: 0
+2026-05-02 18:06:55 - attendance_app - INFO - Session started: Exam_CG_2026_20260502_1806 (Type: Examen)
+2026-05-02 18:07:05 - attendance_app - INFO - Session ended: Exam_CG_2026_20260502_1806 | Total: 1 | Present: 0
+2026-05-03 00:37:29 - attendance_app - INFO - Session started: Cours_CG_2026_S1_20260503 (Type: Cours)
+2026-05-03 00:38:59 - attendance_app - INFO - Session ended: Cours_CG_2026_S1_20260503 | Total: 1 | Present: 0
+2026-05-03 00:43:14 - attendance_app - INFO - Session started: Cours_CG_2026_S1_20260503 (Type: Cours)
+2026-05-03 00:44:58 - attendance_app - INFO - Session ended: Cours_CG_2026_S1_20260503 | Total: 1 | Present: 0
+2026-05-04 02:17:29 - attendance_app - INFO - Session started: Cours_CG_2026_S1_20260504 (Type: Cours)
+2026-05-04 02:18:22 - attendance_app - INFO - Session ended: Cours_CG_2026_S1_20260504 | Total: 1 | Present: 0
+2026-05-04 02:33:44 - attendance_app - INFO - Session started: Cours_CG_2026_S7_20260504 (Type: Cours)
+2026-05-04 02:33:44 - attendance_app - INFO - Session started: Cours_CG_2026_S7_20260504 (Type: Cours)
+2026-05-04 02:34:23 - attendance_app - INFO - Session ended: Cours_CG_2026_S7_20260504 | Total: 1 | Present: 0
+2026-05-04 02:34:23 - attendance_app - INFO - Session ended: Cours_CG_2026_S7_20260504 | Total: 1 | Present: 0
+2026-05-04 02:34:53 - attendance_app - INFO - Session started: Exam_CG_2026_20260504_0234 (Type: Examen)
+2026-05-04 02:34:53 - attendance_app - INFO - Session started: Exam_CG_2026_20260504_0234 (Type: Examen)
+2026-05-04 02:34:53 - attendance_app - INFO - Session started: Exam_CG_2026_20260504_0234 (Type: Examen)
+2026-05-04 02:35:01 - attendance_app - INFO - Session ended: Exam_CG_2026_20260504_0234 | Total: 1 | Present: 0
+2026-05-04 02:35:01 - attendance_app - INFO - Session ended: Exam_CG_2026_20260504_0234 | Total: 1 | Present: 0
+2026-05-04 02:35:01 - attendance_app - INFO - Session ended: Exam_CG_2026_20260504_0234 | Total: 1 | Present: 0
+2026-05-04 02:38:40 - attendance_app - INFO - Session started: Cours_CG_2026_S1_20260504 (Type: Cours)
+2026-05-04 02:38:40 - attendance_app - INFO - Session started: Cours_CG_2026_S1_20260504 (Type: Cours)
+2026-05-04 02:38:40 - attendance_app - INFO - Session started: Cours_CG_2026_S1_20260504 (Type: Cours)
+2026-05-04 02:38:40 - attendance_app - INFO - Session started: Cours_CG_2026_S1_20260504 (Type: Cours)
+2026-05-04 02:38:40 - attendance_app - INFO - Session started: Cours_CG_2026_S1_20260504 (Type: Cours)
+2026-05-04 02:39:24 - attendance_app - INFO - Session ended: Cours_CG_2026_S1_20260504 | Total: 1 | Present: 0
+2026-05-04 02:39:24 - attendance_app - INFO - Session ended: Cours_CG_2026_S1_20260504 | Total: 1 | Present: 0
+2026-05-04 02:39:24 - attendance_app - INFO - Session ended: Cours_CG_2026_S1_20260504 | Total: 1 | Present: 0
+2026-05-04 02:39:24 - attendance_app - INFO - Session ended: Cours_CG_2026_S1_20260504 | Total: 1 | Present: 0
+2026-05-04 02:39:24 - attendance_app - INFO - Session ended: Cours_CG_2026_S1_20260504 | Total: 1 | Present: 0
+2026-05-04 03:03:30 - attendance_app - INFO - Session started: Cours_CG_2026_S1_20260504 (Type: Cours)
+2026-05-04 03:03:45 - attendance_app - INFO - Session ended: Cours_CG_2026_S1_20260504 | Total: 1 | Present: 0
+2026-05-04 19:12:20 - attendance_app - INFO - Session started: Cours_CG_2026_S1_20260504 (Type: Cours)
+2026-05-04 19:12:32 - attendance_app - INFO - Session ended: Cours_CG_2026_S1_20260504 | Total: 1 | Present: 0
+2026-05-04 19:13:01 - attendance_app - INFO - Session started: Exam_CG_2026_20260504_1913 (Type: Examen)
+2026-05-04 19:13:09 - attendance_app - INFO - Session ended: Exam_CG_2026_20260504_1913 | Total: 1 | Present: 0
+2026-05-07 16:00:41 - attendance_app - INFO - Session started: Cours_CG_2026_S1_20260507 (Type: Cours)
+2026-05-07 16:00:53 - attendance_app - INFO - Session ended: Cours_CG_2026_S1_20260507 | Total: 1 | Present: 0
+2026-05-07 16:27:06 - attendance_app - INFO - Session started: Cours_CG_2026_S1_20260507 (Type: Cours)
+2026-05-07 16:27:06 - attendance_app - INFO - Session started: Cours_CG_2026_S1_20260507 (Type: Cours)
+2026-05-07 16:27:13 - attendance_app - INFO - Session ended: Cours_CG_2026_S1_20260507 | Total: 1 | Present: 0
+2026-05-07 16:27:13 - attendance_app - INFO - Session ended: Cours_CG_2026_S1_20260507 | Total: 1 | Present: 0
+2026-05-11 22:13:49 - attendance_app - INFO - Session started: Cours_1_S1_20260511 (Type: Cours)
+2026-05-11 22:20:29 - attendance_app - INFO - Session ended: Cours_1_S1_20260511 | Total: 1 | Present: 0
+2026-06-07 19:19:08 - attendance_app - INFO - Session started: Cours_1_S1_20260607 (Type: Cours)
+2026-06-07 19:19:08 - attendance_app - INFO - Session started: Cours_1_S1_20260607 (Type: Cours)
+2026-06-07 19:20:09 - attendance_app - INFO - Session ended: Cours_1_S1_20260607 | Total: 1 | Present: 0
+2026-06-07 19:20:09 - attendance_app - INFO - Session ended: Cours_1_S1_20260607 | Total: 1 | Present: 0
+2026-06-07 19:21:35 - attendance_app - INFO - Session started: Exam_1_20260607_1921 (Type: Examen)
+2026-06-07 19:21:35 - attendance_app - INFO - Session started: Exam_1_20260607_1921 (Type: Examen)
+2026-06-07 19:21:35 - attendance_app - INFO - Session started: Exam_1_20260607_1921 (Type: Examen)
+2026-06-07 19:21:54 - attendance_app - INFO - Session ended: Exam_1_20260607_1921 | Total: 1 | Present: 0
+2026-06-07 19:21:54 - attendance_app - INFO - Session ended: Exam_1_20260607_1921 | Total: 1 | Present: 0
+2026-06-07 19:21:54 - attendance_app - INFO - Session ended: Exam_1_20260607_1921 | Total: 1 | Present: 0
+2026-06-08 00:20:42 - attendance_app - INFO - Session started: Exam_1_20260608_0020 (Type: Examen)
+2026-06-08 00:21:21 - attendance_app - INFO - Session ended: Exam_1_20260608_0020 | Total: 1 | Present: 0
+2026-06-08 00:21:42 - attendance_app - INFO - Session started: Cours_1_S1_20260608 (Type: Cours)
+2026-06-08 00:21:42 - attendance_app - INFO - Session started: Cours_1_S1_20260608 (Type: Cours)
+2026-06-08 00:21:59 - attendance_app - INFO - Session ended: Cours_1_S1_20260608 | Total: 1 | Present: 0
+2026-06-08 00:21:59 - attendance_app - INFO - Session ended: Cours_1_S1_20260608 | Total: 1 | Present: 0

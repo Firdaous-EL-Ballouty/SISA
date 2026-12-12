@@ -1,0 +1,322 @@
+2026-01-29 01:02:50 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-01-29 01:02:50 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-01-29 01:02:50 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-01-29 01:02:50 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-01-29 01:02:50 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-01-29 01:02:50 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-01-29T01:02:50.489276
+2026-01-29 01:02:50 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-01-29T01:02:50.489276
+2026-01-29 01:02:50 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-01-29T01:02:50.489276
+2026-01-29 01:02:50 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-01-29T01:02:50.489276
+2026-01-29 01:02:50 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-01-29T01:02:50.489276
+2026-01-29 01:02:50 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-01-29 01:02:50 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-01-29 01:02:50 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-01-29 01:02:50 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-01-29 01:02:50 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-01-29 02:52:17 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-01-29 02:52:17 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-01-29 02:52:17 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-01-29 02:52:17 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-01-29 02:52:17 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-01-29 02:52:17 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-01-29T02:52:17.631026
+2026-01-29 02:52:17 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-01-29T02:52:17.631026
+2026-01-29 02:52:17 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-01-29T02:52:17.631026
+2026-01-29 02:52:17 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-01-29T02:52:17.631026
+2026-01-29 02:52:17 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-01-29T02:52:17.631026
+2026-01-29 02:52:17 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-01-29 02:52:17 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-01-29 02:52:17 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-01-29 02:52:17 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-01-29 02:52:17 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-01-29 16:10:22 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-01-29 16:10:22 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-01-29 16:10:22 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-01-29 16:10:22 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-01-29 16:10:22 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-01-29 16:10:22 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-01-29T16:10:22.267088
+2026-01-29 16:10:22 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-01-29T16:10:22.267088
+2026-01-29 16:10:22 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-01-29T16:10:22.267088
+2026-01-29 16:10:22 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-01-29T16:10:22.267088
+2026-01-29 16:10:22 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-01-29T16:10:22.267088
+2026-01-29 16:10:22 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-01-29 16:10:22 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-01-29 16:10:22 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-01-29 16:10:22 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-01-29 16:10:22 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-01-29 16:39:03 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-01-29 16:39:03 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-01-29 16:39:03 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-01-29 16:39:03 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-01-29 16:39:03 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-01-29 16:39:03 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-01-29T16:39:03.865390
+2026-01-29 16:39:03 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-01-29T16:39:03.865390
+2026-01-29 16:39:03 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-01-29T16:39:03.865390
+2026-01-29 16:39:03 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-01-29T16:39:03.865390
+2026-01-29 16:39:03 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-01-29T16:39:03.865390
+2026-01-29 16:39:03 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-01-29 16:39:03 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-01-29 16:39:03 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-01-29 16:39:03 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-01-29 16:39:03 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-01-29 16:40:31 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-01-29 16:40:31 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-01-29 16:40:31 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-01-29 16:40:31 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-01-29 16:40:31 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-01-29 16:40:31 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-01-29T16:40:31.344217
+2026-01-29 16:40:31 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-01-29T16:40:31.344217
+2026-01-29 16:40:31 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-01-29T16:40:31.344217
+2026-01-29 16:40:31 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-01-29T16:40:31.344217
+2026-01-29 16:40:31 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-01-29T16:40:31.344217
+2026-01-29 16:40:31 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-01-29 16:40:31 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-01-29 16:40:31 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-01-29 16:40:31 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-01-29 16:40:31 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-01-29 16:43:37 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-01-29 16:43:37 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-01-29 16:43:37 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-01-29 16:43:37 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-01-29 16:43:37 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-01-29 16:43:37 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-01-29T16:43:37.781407
+2026-01-29 16:43:37 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-01-29T16:43:37.781407
+2026-01-29 16:43:37 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-01-29T16:43:37.781407
+2026-01-29 16:43:37 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-01-29T16:43:37.781407
+2026-01-29 16:43:37 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-01-29T16:43:37.781407
+2026-01-29 16:43:37 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-01-29 16:43:37 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-01-29 16:43:37 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-01-29 16:43:37 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-01-29 16:43:37 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-01-29 21:42:49 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-01-29 21:42:49 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-01-29 21:42:49 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-01-29 21:42:49 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-01-29 21:42:49 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-01-29 21:42:49 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-01-29T21:42:49.868198
+2026-01-29 21:42:49 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-01-29T21:42:49.868198
+2026-01-29 21:42:49 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-01-29T21:42:49.868198
+2026-01-29 21:42:49 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-01-29T21:42:49.868198
+2026-01-29 21:42:49 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-01-29T21:42:49.868198
+2026-01-29 21:42:49 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-01-29 21:42:49 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-01-29 21:42:49 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-01-29 21:42:49 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-01-29 21:42:49 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-01-29 21:45:24 - attendance_security - INFO - [UNKNOWN_FACE] session_id=Session_20260129_0125 | action=Added as new student | details=Student: 0, Validator: omar omar
+2026-01-29 21:45:24 - attendance_security - INFO - [UNKNOWN_FACE] session_id=Session_20260129_0125 | action=Added as new student | details=Student: 0, Validator: omar omar
+2026-01-29 21:45:24 - attendance_security - INFO - [STUDENT_ADDED] student_name=0 | source=Unknown face workflow
+2026-01-29 21:45:24 - attendance_security - INFO - [STUDENT_ADDED] student_name=0 | source=Unknown face workflow
+2026-01-29 22:55:33 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-01-29 22:55:33 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-01-29 22:55:33 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-01-29 22:55:33 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-01-29 22:55:33 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-01-29 22:55:33 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-01-29T22:55:33.675979
+2026-01-29 22:55:33 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-01-29T22:55:33.675979
+2026-01-29 22:55:33 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-01-29T22:55:33.675979
+2026-01-29 22:55:33 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-01-29T22:55:33.675979
+2026-01-29 22:55:33 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-01-29T22:55:33.675979
+2026-01-29 22:55:33 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-01-29 22:55:33 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-01-29 22:55:33 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-01-29 22:55:33 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-01-29 22:55:33 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-01-29 23:07:23 - attendance_security - INFO - [VALIDATION] anomaly_id=1 | validator=x x | action=Rejeté | timestamp=2026-01-29T23:07:23.489438
+2026-01-29 23:07:23 - attendance_security - INFO - [VALIDATION] anomaly_id=1 | validator=x x | action=Rejeté | timestamp=2026-01-29T23:07:23.489438
+2026-01-29 23:07:23 - attendance_security - INFO - [VALIDATION] anomaly_id=1 | validator=x x | action=Rejeté | timestamp=2026-01-29T23:07:23.489438
+2026-01-31 02:12:18 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-01-31 02:12:18 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-01-31 02:12:18 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-01-31 02:12:18 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-01-31 02:12:18 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-01-31 02:12:18 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-01-31T02:12:18.868138
+2026-01-31 02:12:18 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-01-31T02:12:18.868138
+2026-01-31 02:12:18 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-01-31T02:12:18.868138
+2026-01-31 02:12:18 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-01-31T02:12:18.868138
+2026-01-31 02:12:18 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-01-31T02:12:18.868138
+2026-01-31 02:12:18 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-01-31 02:12:18 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-01-31 02:12:18 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-01-31 02:12:18 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-01-31 02:12:18 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-01-31 03:16:47 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-01-31 03:16:47 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-01-31 03:16:47 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-01-31 03:16:47 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-01-31 03:16:47 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-01-31 03:16:47 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-01-31T03:16:47.772114
+2026-01-31 03:16:47 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-01-31T03:16:47.772114
+2026-01-31 03:16:47 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-01-31T03:16:47.772114
+2026-01-31 03:16:47 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-01-31T03:16:47.772114
+2026-01-31 03:16:47 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-01-31T03:16:47.772114
+2026-01-31 03:16:47 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-01-31 03:16:47 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-01-31 03:16:47 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-01-31 03:16:47 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-01-31 03:16:47 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-01-31 22:58:15 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-01-31 22:58:15 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-01-31 22:58:15 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-01-31 22:58:15 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-01-31 22:58:15 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-01-31 22:58:15 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-01-31T22:58:15.613245
+2026-01-31 22:58:15 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-01-31T22:58:15.613245
+2026-01-31 22:58:15 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-01-31T22:58:15.613245
+2026-01-31 22:58:15 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-01-31T22:58:15.613245
+2026-01-31 22:58:15 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-01-31T22:58:15.613245
+2026-01-31 22:58:15 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-01-31 22:58:15 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-01-31 22:58:15 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-01-31 22:58:15 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-01-31 22:58:15 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-02-01 02:15:12 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-02-01 02:15:12 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-02-01 02:15:12 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-02-01 02:15:12 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-02-01 02:15:12 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-02-01 02:15:12 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-02-01T02:15:12.099839
+2026-02-01 02:15:12 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-02-01T02:15:12.099839
+2026-02-01 02:15:12 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-02-01T02:15:12.099839
+2026-02-01 02:15:12 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-02-01T02:15:12.099839
+2026-02-01 02:15:12 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-02-01T02:15:12.099839
+2026-02-01 02:15:12 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-02-01 02:15:12 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-02-01 02:15:12 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-02-01 02:15:12 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-02-01 02:15:12 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-04-16 21:41:58 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-04-16 21:41:58 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-04-16 21:41:58 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-04-16 21:41:58 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-04-16 21:41:58 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-04-16 21:41:58 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-04-16T21:41:58.448144
+2026-04-16 21:41:58 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-04-16T21:41:58.448144
+2026-04-16 21:41:58 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-04-16T21:41:58.448144
+2026-04-16 21:41:58 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-04-16T21:41:58.448144
+2026-04-16 21:41:58 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-04-16T21:41:58.448144
+2026-04-16 21:41:58 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-04-16 21:41:58 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-04-16 21:41:58 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-04-16 21:41:58 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-04-16 21:41:58 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-04-26 18:14:16 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-04-26 18:14:16 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-04-26 18:14:16 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-04-26 18:14:16 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-04-26 18:14:16 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-04-26 18:14:16 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-04-26T18:14:16.186357
+2026-04-26 18:14:16 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-04-26T18:14:16.186357
+2026-04-26 18:14:16 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-04-26T18:14:16.186357
+2026-04-26 18:14:16 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-04-26T18:14:16.186357
+2026-04-26 18:14:16 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-04-26T18:14:16.186357
+2026-04-26 18:14:16 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-04-26 18:14:16 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-04-26 18:14:16 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-04-26 18:14:16 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-04-26 18:14:16 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-04-27 01:41:34 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-04-27 01:41:34 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-04-27 01:41:34 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-04-27 01:41:34 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-04-27 01:41:34 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-04-27 01:41:34 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-04-27T01:41:34.356186
+2026-04-27 01:41:34 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-04-27T01:41:34.356186
+2026-04-27 01:41:34 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-04-27T01:41:34.356186
+2026-04-27 01:41:34 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-04-27T01:41:34.356186
+2026-04-27 01:41:34 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-04-27T01:41:34.356186
+2026-04-27 01:41:34 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-04-27 01:41:34 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-04-27 01:41:34 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-04-27 01:41:34 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-04-27 01:41:34 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-04-27 01:54:23 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-04-27 01:54:23 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-04-27 01:54:23 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-04-27 01:54:23 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-04-27 01:54:23 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-04-27 01:54:23 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-04-27T01:54:23.685825
+2026-04-27 01:54:23 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-04-27T01:54:23.685825
+2026-04-27 01:54:23 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-04-27T01:54:23.685825
+2026-04-27 01:54:23 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-04-27T01:54:23.685825
+2026-04-27 01:54:23 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-04-27T01:54:23.685825
+2026-04-27 01:54:23 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-04-27 01:54:23 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-04-27 01:54:23 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-04-27 01:54:23 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-04-27 01:54:23 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-04-27 02:11:22 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-04-27 02:11:22 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-04-27 02:11:22 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-04-27 02:11:22 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-04-27 02:11:22 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-04-27 02:11:22 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-04-27T02:11:22.888808
+2026-04-27 02:11:22 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-04-27T02:11:22.888808
+2026-04-27 02:11:22 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-04-27T02:11:22.888808
+2026-04-27 02:11:22 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-04-27T02:11:22.888808
+2026-04-27 02:11:22 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-04-27T02:11:22.888808
+2026-04-27 02:11:22 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-04-27 02:11:22 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-04-27 02:11:22 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-04-27 02:11:22 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-04-27 02:11:22 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-04-27 02:39:38 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-04-27 02:39:38 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-04-27 02:39:38 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-04-27 02:39:38 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-04-27 02:39:38 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-04-27 02:39:38 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-04-27T02:39:38.463380
+2026-04-27 02:39:38 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-04-27T02:39:38.463380
+2026-04-27 02:39:38 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-04-27T02:39:38.463380
+2026-04-27 02:39:38 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-04-27T02:39:38.463380
+2026-04-27 02:39:38 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-04-27T02:39:38.463380
+2026-04-27 02:39:38 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-04-27 02:39:38 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-04-27 02:39:38 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-04-27 02:39:38 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-04-27 02:39:38 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-04-27 02:42:07 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-04-27 02:42:07 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-04-27 02:42:07 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-04-27 02:42:07 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-04-27 02:42:07 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-04-27 02:42:07 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-04-27T02:42:07.301402
+2026-04-27 02:42:07 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-04-27T02:42:07.301402
+2026-04-27 02:42:07 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-04-27T02:42:07.301402
+2026-04-27 02:42:07 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-04-27T02:42:07.301402
+2026-04-27 02:42:07 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-04-27T02:42:07.301402
+2026-04-27 02:42:07 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-04-27 02:42:07 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-04-27 02:42:07 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-04-27 02:42:07 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-04-27 02:42:07 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-04-27 12:34:13 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-04-27 12:34:13 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-04-27 12:34:13 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-04-27 12:34:13 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-04-27 12:34:13 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-04-27 12:34:13 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-04-27T12:34:13.573014
+2026-04-27 12:34:13 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-04-27T12:34:13.573014
+2026-04-27 12:34:13 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-04-27T12:34:13.573014
+2026-04-27 12:34:13 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-04-27T12:34:13.573014
+2026-04-27 12:34:13 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-04-27T12:34:13.573014
+2026-04-27 12:34:13 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-04-27 12:34:13 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-04-27 12:34:13 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-04-27 12:34:13 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-04-27 12:34:13 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-04-27 12:36:10 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-04-27 12:36:10 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-04-27 12:36:10 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-04-27 12:36:10 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-04-27 12:36:10 - attendance_security - INFO - [TEST_EVENT] test=data
+2026-04-27 12:36:10 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-04-27T12:36:10.934112
+2026-04-27 12:36:10 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-04-27T12:36:10.934112
+2026-04-27 12:36:10 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-04-27T12:36:10.934112
+2026-04-27 12:36:10 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-04-27T12:36:10.934112
+2026-04-27 12:36:10 - attendance_security - INFO - [VALIDATION] anomaly_id=123 | validator=test_user | action=Validated | timestamp=2026-04-27T12:36:10.934112
+2026-04-27 12:36:10 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-04-27 12:36:10 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-04-27 12:36:10 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-04-27 12:36:10 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
+2026-04-27 12:36:10 - attendance_security - INFO - [UNKNOWN_FACE] session_id=test_session | action=test_action | details=test_details
